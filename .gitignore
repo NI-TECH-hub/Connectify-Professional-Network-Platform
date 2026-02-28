@@ -1,0 +1,21 @@
+# IntelliJ
+.idea/
+*.iml
+*.iws
+
+# Maven/Gradle
+target/
+build/
+*.class
+
+# Spring Boot
+*.jar
+*.war
+
+# Environment
+.env
+application-secret.properties
+
+# OS
+.DS_Store
+Thumbs.db
